@@ -1,7 +1,9 @@
 `--formatOut ()`
 
-* positional `<string>`
-* length `-l --length <integer>`
-* size `-s --size <integer>`
-* offset `-o --offset <integer>`
-* filler `-f --filler <byte>`
+Parameters
+
+* `positional <string>`
+* `-l --length <integer>`
+* `-s --size <integer>`
+* `-o --offset <integer>`
+* `-f --filler <byte>`
