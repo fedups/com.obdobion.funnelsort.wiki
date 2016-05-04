@@ -23,13 +23,10 @@ Column references defining the output file layout.
 
 * `-o --offset <integer>` _(optional)_
 
-    The zero relative offset from the beginning of a row.  This will be
-            computed, if not specified, to be the location of the previous
-            column plus the length of the previous column.  Most often this
-            parameter is not needed.
+    The zero relative offset from the beginning of the input data field.  
             The value must be at least 0.
             If unspecified, the default will be 0.
 
 * `-f --filler <byte>` _(optional)_
 
-    The trailing filler character to use for a short field.
+    The trailing filler character to use for a short field.  The default is a space.
