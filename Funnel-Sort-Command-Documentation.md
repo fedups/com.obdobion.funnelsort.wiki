@@ -22,6 +22,8 @@ This is an alphabetic list of all of the features.  A quick and easy reminder of
 
 [[input file specification]]
 
+[[help]]
+
 [[maxrows]]
 
 [[orderby]]
