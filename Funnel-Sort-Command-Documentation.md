@@ -20,13 +20,13 @@ This is an alphabetic list of all of the features.  A quick and easy reminder of
 
 [[formatOut]]
 
+[[input file specification]]
+
 [[maxrows]]
 
 [[orderby]]
 
 [[outputfilename]]
-
-[[input file specification]]
 
 [[power]]
 
