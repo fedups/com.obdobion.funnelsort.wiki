@@ -1,8 +1,8 @@
 `--help`
 
-This is the result as of v1.5.6
+' This is the result as of v1.5.6
 
-`    [positional <wildfiles>]
+    [positional <wildfiles>]
         The input file or files to be processed.  Wild cards are allowed in the
         filename only and the path (** indicates multiple path segments).
         Sysin is assumed if this parameter is not provided.
