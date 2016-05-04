@@ -1,4 +1,4 @@
-### --formatOut ()
+`--formatOut ()`
 
 * positional `<string>`
 * length `-l --length <integer>`
