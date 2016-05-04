@@ -1,4 +1,4 @@
-`--orderby ()`
+`--orderby ()` _(optional)_
 
 The sort keys defined from columns.
         Although no value is required, if you specify one you must specify at
@@ -10,7 +10,7 @@ Parameters
 
     A previously defined column name.
 
-* `positional <enum>`
+* `positional <enum>` _(optional)_
 
     The direction of the sort for this key. AASC and ADESC are absolute
             values of the key - the case of letters would not matter and the
