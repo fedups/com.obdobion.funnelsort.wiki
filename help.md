@@ -1,4 +1,4 @@
-`--help`
+`--help` _(optional)_
 
 ' This is the result as of v1.5.6
 
