@@ -17,7 +17,7 @@ Column references defining the input file layout.  Although no value is required
 * `-f --field <integer>`  _(optional)_
 
     If this is a CSV file then use this instead of offset and length.
-            The value must be at least 0.
+            The value must be at least 0.  The first field is referenced by 0 (zero).
 
 * `-o --offset <integer>`  _(optional)_
 
