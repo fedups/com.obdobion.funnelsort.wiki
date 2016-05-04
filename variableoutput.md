@@ -1,3 +1,3 @@
 `--variableoutput`
 
-Use this to cause a fixed input to be written as variable.
+Use this to cause a [[fixed]] input to be written as variable.
