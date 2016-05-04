@@ -26,7 +26,7 @@ This is an alphabetic list of all of the features.  A quick and easy reminder of
 
 [[outputfilename]]
 
-[[positional <wildfiles>]]
+[[input file specification]]
 
 [[power]]
 
