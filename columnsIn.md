@@ -1,11 +1,10 @@
-[[name]]
+`--columnsIn ()]`
 
-[[positional <enum>]]
+Parameters
 
-[[field]]
-
-[[offset]]
-
-[[length]]
-
-[[format]]
+* `-n --name <string>`
+* `positional <enum>`
+* `-f --field <integer>`
+* `-o --offset <integer>`
+* `-l --length <integer>`
+* `-d --format <string>`
