@@ -1,4 +1,4 @@
-`-d --duplicate <enum>`
+`-d --duplicate <enum>` _(optional)_
 
 Special handling of duplicate keyed rows.
         Upper vs lower case matters.
