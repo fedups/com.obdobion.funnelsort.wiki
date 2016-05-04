@@ -1,4 +1,4 @@
-`--maxrows <long>`
+`--maxrows <long>` _(optional)_
 
 Used for variable length input, estimate the number of rows.  Too low
         could cause problems.
