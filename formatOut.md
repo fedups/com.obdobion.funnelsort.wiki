@@ -1,4 +1,4 @@
-`--formatOut ()`
+`--formatOut ()` _(optional)_
 
 Column references defining the output file layout.
         Although no value is required, if you specify one you must specify at
@@ -10,19 +10,18 @@ Column references defining the output file layout.
 
     A previously defined column name.
 
-* `-l --length <integer>`
+* `-l --length <integer>` _(optional)_
 
     The length of the key in bytes.
             The value must be from 1 to 255 inclusive.
-            If unspecified, the default will be 255.
+             If not specified then the [[columnsIn]] definition length will be used.
 
-* `-s --size <integer>`
+* `-s --size <integer>` _(optional)_
 
-    The number of characters this field will use on output.
+    The number of characters this field will use on output. If not specified then the length will be used.
             The value must be from 1 to 255 inclusive.
-            If unspecified, the default will be 255.
 
-* `-o --offset <integer>`
+* `-o --offset <integer>` _(optional)_
 
     The zero relative offset from the beginning of a row.  This will be
             computed, if not specified, to be the location of the previous
@@ -31,6 +30,6 @@ Column references defining the output file layout.
             The value must be at least 0.
             If unspecified, the default will be 0.
 
-* `-f --filler <byte>`
+* `-f --filler <byte>` _(optional)_
 
     The trailing filler character to use for a short field.
