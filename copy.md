@@ -1,4 +1,4 @@
-`-c --copy <enum>`
+`-c --copy <enum>` _(optional)_
 
 Defines the process that will take place on the input.
         Upper vs lower case matters.
