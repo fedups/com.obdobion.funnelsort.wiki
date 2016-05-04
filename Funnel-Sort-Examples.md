@@ -2,14 +2,17 @@ Each of these examples will use the made up file names of "MyFile.in" and "MyFil
 
 The examples are kept as simple as possible to showcase a specific feature only.  It will most likely be the case that you would more than one example to piece together a sort that you are in need of.
 
-[[Sorting piped-input]]
+This is a sorted list of all the examples.  The documentation for each command also links to a subset of these same examples.
+
 
 [[Sorting a single file in the local directory]]
 
 [[Sorting a single file that needs a path name]]
 
-[[Wildcards in the input file specification]]
+[[Sorting multiple files in a single run]]
 
 [[Sorting multiple files into a single output file (merging)]]
 
-[[Sorting multiple files in a single run]]
+[[Sorting piped-input]]
+
+[[Wildcards in the input file specification]]
