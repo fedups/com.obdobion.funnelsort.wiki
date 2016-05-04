@@ -11,4 +11,4 @@ Double quote the parameter (string) so that the DOS command line processor prope
 
 `<DoubleQuote><SingleQuote>YourEquationHere<SingleQuote><DoubleQuote>`
 
-As in: `--where "'medianHouseholdIncome >= 30,000 && medianHouseholdIncome < 40,000'"`
+As in: `--where "'medianHouseholdIncome >= 30000 && medianHouseholdIncome < 40000'"`
