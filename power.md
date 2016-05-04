@@ -1,4 +1,4 @@
-`--power <integer>`
+`--power <integer>` _(optional)_
 
 The depth of the funnel.  The bigger this number is, the more memory
         will be used.  This is computed when --[[maxRows]] or --[[fixed]] is specified.
