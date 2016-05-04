@@ -1,4 +1,4 @@
-`positional <wildfiles>`
+`positional <wildfiles>` _(Optional)_
 
 The input file or files to be processed.  Wild cards are allowed in the
         filename only and the path (** indicates multiple path segments).
