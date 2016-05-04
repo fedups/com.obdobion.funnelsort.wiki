@@ -1,4 +1,4 @@
-`--columnsIn ()`
+`--columnsIn ()` _(optional)_
 
 Column references defining the input file layout.  Although no value is required, if you specify one you must specify at        least 1.
 
@@ -14,12 +14,12 @@ Column references defining the input file layout.  Although no value is required
             Upper vs lower case matters.
             Possible choices are: String Integer Float BInteger BFloat Date
 
-* `-f --field <integer>` 
+* `-f --field <integer>`  _(optional)_
 
     If this is a CSV file then use this instead of offset and length.
             The value must be at least 0.
 
-* `-o --offset <integer>` 
+* `-o --offset <integer>`  _(optional)_
 
     The zero relative offset from the beginning of a row.  This will be
             computed, if not specified, to be the location of the previous
@@ -28,13 +28,13 @@ Column references defining the input file layout.  Although no value is required
             The value must be at least 0.
             If unspecified, the default will be 0.
 
-* `-l --length <integer>` 
+* `-l --length <integer>`
 
     The length of the key in bytes.           
 The value must be from 1 to 255 inclusive
             If unspecified, the default will be 255.
 
-* `-d --format <string>` 
+* `-d --format <string>`  _(optional)_
 
     The parsing format for converting the contents of the key in the
             file to an internal representation. Use Java SimpleDateFormat rules
