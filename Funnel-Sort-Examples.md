@@ -7,9 +7,7 @@ The examples are kept as simple as possible to showcase a specific feature only.
 _The documentation for each command also links to a subset of these same examples._
 
 
-[[Sorting a single file in the local directory]]
-
-[[Sorting a single file that needs a path name]]
+[[Sorting a file]]
 
 [[Sorting multiple files in a single run]]
 
