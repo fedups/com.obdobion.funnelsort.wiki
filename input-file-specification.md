@@ -11,7 +11,7 @@ The input file or files to be processed.  Wild cards are allowed in the
 
 [[Sorting piped-input]]
 
-[[Sorting a file]]
+[[Sorting a file to standard out (console)]]
 
 [[Wildcards in the input file specification]]
 
