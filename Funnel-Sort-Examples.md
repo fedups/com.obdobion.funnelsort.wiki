@@ -1,8 +1,10 @@
-Each of these examples will use the made up file names of "MyFile.in" and "MyFile.out".  Some examples may not use these files.  Other examples will need more than one input file and in those cases a number will be added to the file names.  When you use these examples make sure to replace the file names with the ones that you need on your system.
+All examples are also provided as files in the installation directory under the "examples" folder.  Each page listed below will show how the example works and then show you how to run the example using the provided files.  In most cases this will be in the format of `funnel @example.fun`.  Remember that funnel can accept its parameters from a file when that file name is preceded with `@`, in this case it was the example.fun file that contains the sort parameters.  The parameters in the example.fun file could just as well been typed on the command line, but are provided as command files to make them as easy as possible to run.
 
 The examples are kept as simple as possible to showcase a specific feature only.  It will most likely be the case that you would more than one example to piece together a sort that you are in need of.
 
-This is a sorted list of all the examples.  The documentation for each command also links to a subset of these same examples.
+##### Sorted list of all the examples
+
+_The documentation for each command also links to a subset of these same examples._
 
 
 [[Sorting a single file in the local directory]]
