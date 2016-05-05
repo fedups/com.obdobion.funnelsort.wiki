@@ -11,9 +11,7 @@ The input file or files to be processed.  Wild cards are allowed in the
 
 [[Sorting piped-input]]
 
-[[Sorting a single file in the local directory]]
-
-[[Sorting a single file that needs a path name]]
+[[Sorting a file]]
 
 [[Wildcards in the input file specification]]
 
