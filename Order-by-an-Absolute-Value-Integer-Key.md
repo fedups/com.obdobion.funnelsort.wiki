@@ -24,4 +24,4 @@ Using a predefined, reusable, column definition for this file.
 
 Crazy-short, almost unreadable, concentrated command.
 
-`cmd> funnel 'c:/Program Files/funnel/examples/data/MyDataVariable.in' --col(-nmedianHouseholdIncome-o19l7 int) --ord(medianHouseholdIncome aasc)`
+`cmd> funnel 'c:/Program Files/funnel/examples/data/MyDataVariable.in' --col(-o19l7-nI int) --ord(I aasc)`
