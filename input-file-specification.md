@@ -7,7 +7,7 @@ The input file or files to be processed.  Wild cards are allowed in the
         least 1.
         Upper vs lower case matters.
 
-#### Examples
+##### Examples
 
 [[Sorting piped-input]]
 
