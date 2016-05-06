@@ -2,6 +2,10 @@
 
 Column references defining the input file layout.  Although no value is required, if you specify one you must specify at        least 1.
 
+You might be wondering why there is a need for the --columnsIn parameter, especially if you are just starting and only want to sort a file.  It would seem cumbersome to separately define the columns and then use the [[orderBy]] parameter to indicate that, yes in fact, you want to sort on those columns you just defined.  But when you start using the [[where]] and [[stopWhen]] parameters that also use the column names you will see that defining them separately from the [[orderBy]] is better.
+
+It is likely that for common files you will define the columns in a separate file and then simply specify that definition file (using @) each time you are processing the file.  Therefore, the columns are defined once and reused.  Most examples show this technique.
+
 #### Parameters
 
 * `-n --name <string>`
