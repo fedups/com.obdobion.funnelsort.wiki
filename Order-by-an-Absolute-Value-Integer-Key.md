@@ -21,3 +21,7 @@ Using abbreviations and defaults.
 Using a predefined, reusable, column definition for this file.
 
 `cmd> funnel 'c:/Program Files/funnel/examples/data/MyDataVariable.in' @MyDataVariable.def --ord(medianHouseholdIncome aasc)`
+
+Crazy-short, almost unreadable, concentrated command.
+
+`cmd> funnel 'c:/Program Files/funnel/examples/data/MyDataVariable.in' --col(-nmedianHouseholdIncome-o19l7 int) --ord(medianHouseholdIncome aasc)`
