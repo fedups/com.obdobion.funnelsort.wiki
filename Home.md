@@ -1,4 +1,4 @@
-Welcome to the funnel sort wiki!  Funnel is a command line sort and file modification utility.
+Welcome to the funnel sort wiki!  Funnel is a command line sort and file modification utility.  If you are looking for the install program then try here [DOWNLOAD](https://github.com/fedup41/funnelsort/releases).
 
 [[Funnel Sort Examples]].  There are many ways to use funnel sort and that means there is some complexity it providing the proper instructions to make it do what you want.  It can be very simple to use and then it can also get complex.  These examples will ease the effort of using funnel sort.
 
