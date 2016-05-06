@@ -1,45 +1,57 @@
-This is an alphabetic list of all of the features.  A quick and easy reminder of how to use these is to run funnel sort with the --help option.
+This is an organized list of all of the features.  A quick and easy reminder of how to use these is to run funnel sort with the --help option.
 
-[[cacheInput]]
-
-[[columnsIn]]
-
-[[copy]]
-
-[[csv]]
-
-[[diskWork]]
-
-[[duplicate]]
-
-[[eol]]
-
-[[eolOut]]
-
-[[fixed]]
-
-[[formatOut]]
+##### Sorting / Merging Parameters
 
 [[input file specification]]
 
-[[help]]
-
-[[maxrows]]
+[[outputfilename]]
 
 [[orderby]]
 
-[[outputfilename]]
-
-[[power]]
-
 [[replace]]
+
+[[copy]]
+
+##### Record Selection Parameters
+
+[[duplicate]]
 
 [[stopWhen]]
 
+[[where]]
+
+##### Record Modification Parameters
+
+[[formatOut]]
+
 [[variableoutput]]
+
+[[eolOut]]
+
+##### File Definition Parameters
+
+[[columnsIn]]
+
+[[csv]]
+
+[[eol]]
+
+[[fixed]]
+
+##### Processing Control Parameters
+
+[[maxrows]]
+
+[[diskWork]]
+
+[[cacheInput]]
+
+[[power]]
+
+[[workDirectory]]
+
+##### Informational Parameters
 
 [[version]]
 
-[[where]]
-
-[[workDirectory]]
+[[help]]
