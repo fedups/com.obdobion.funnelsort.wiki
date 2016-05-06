@@ -30,3 +30,11 @@ See the [[columnsIn]] parameter since it is a prerequisite to using this orderBy
 [[Order One Key Ascending]]
 
 [[Order Multiple Keys]]
+
+[[Order by an Integer Key]]
+
+[[Order by an Absolute Value Integer Key]]
+
+[[Order by a Floating Point Number Key]]
+
+[[Order by a Descending Date Key]]
