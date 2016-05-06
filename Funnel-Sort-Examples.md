@@ -8,6 +8,18 @@ _The documentation for each command also links to a subset of these same example
 
 [[Creating a new file]]
 
+[[Order by a Descending Date Key]]
+
+[[Order by a Floating Point Number Key]]
+
+[[Order by an Absolute Value Integer Key]]
+
+[[Order by an Integer Key]]
+
+[[Order Multiple Keys]]
+
+[[Order One Key Ascending]]
+
 [[Sorting a file to standard out (console)]]
 
 [[Sorting multiple files in a single run]]
