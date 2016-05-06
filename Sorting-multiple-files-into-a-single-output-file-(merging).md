@@ -1,6 +1,6 @@
 ##### Command
 
-`"c:/Program Files/funnel/examples/data/MyDataVariable1.in" "c:/Program Files/funnel/examples/data/MyDataVariable2.in"`
+`'c:/Program Files/funnel/examples/data/MyDataVariable1.in' 'c:/Program Files/funnel/examples/data/MyDataVariable2.in'`
 
 ##### Comments
 
@@ -12,4 +12,4 @@ The input files are read and sorted on the entire contents of each record.  Then
 
 ##### Alternatives
 
-`cmd> funnel "'c:/Program Files/funnel/examples/data/MyDataVariable1.in' 'c:/Program Files/funnel/examples/data/MyDataVariable2.in'"`
+`cmd> funnel 'c:/Program Files/funnel/examples/data/MyDataVariable1.in' 'c:/Program Files/funnel/examples/data/MyDataVariable2.in'`
