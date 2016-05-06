@@ -20,8 +20,8 @@ The file will be sorted first by the FIPS2 data, which is the second character o
 
 Using abbreviations and defaults.
 
-cmd> funnel `c:/Program Files/funnel/examples/data/MyDataVariable.in' --col(-n FIPS2 Int -o1 -l1)(-n stateName String -o26 -l20) --ord         (FIPS2)         (stateName desc)`
+`cmd> funnel 'c:/Program Files/funnel/examples/data/MyDataVariable.in' --col(-n FIPS2 Int -o1 -l1)(-n stateName String -o26 -l20) --ord         (FIPS2)         (stateName desc)`
 
 Using a predefined, reusable, column definition for this file.
 
-cmd> funnel `c:/Program Files/funnel/examples/data/MyDataVariable.in' @MyDataVariable.def --ord         (FIPS2)         (stateName desc)`
+`cmd> funnel 'c:/Program Files/funnel/examples/data/MyDataVariable.in' @MyDataVariable.def --ord         (FIPS2)         (stateName desc)`
