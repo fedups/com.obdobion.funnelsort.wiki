@@ -1,6 +1,6 @@
 ##### Command
 
-`"c:/Program Files/funnel/examples/data/MyDataVariable?.in"`
+`'c:/Program Files/funnel/examples/data/MyDataVariable?.in'`
 
 ##### Comments
 
@@ -14,4 +14,4 @@ In this example, the two files will be merged together.
 
 ##### Alternatives
 
-`cmd> funnel "c:/Program Files/funnel/examples/data/MyDataVariable?.in"`
+`cmd> funnel 'c:/Program Files/funnel/examples/data/MyDataVariable?.in'`
