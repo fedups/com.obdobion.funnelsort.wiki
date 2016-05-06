@@ -1,6 +1,6 @@
 ##### Command
 
-`"c:/Program Files/funnel/examples/data/MyDataVariable1.in" "c:/Program Files/funnel/examples/data/MyDataVariable2.in"`
+`'c:/Program Files/funnel/examples/data/MyDataVariable1.in' 'c:/Program Files/funnel/examples/data/MyDataVariable2.in'`
 
 ##### Comments
 
@@ -12,6 +12,6 @@ It doesn't get much simpler than this.  The input file is read and sorted on the
 
 ##### Alternatives
 
-`cmd> funnel "'c:/Program Files/funnel/examples/data/MyDataVariable1.in' 'c:/Program Files/funnel/examples/data/MyDataVariable2.in'" --replace` 
+`cmd> funnel 'c:/Program Files/funnel/examples/data/MyDataVariable1.in' 'c:/Program Files/funnel/examples/data/MyDataVariable2.in' --replace` 
 
-Or abbreviated: `cmd> funnel "'c:/Program Files/funnel/examples/data/MyDataVariable1.in' 'c:/Program Files/funnel/examples/data/MyDataVariable2.in'" -r` 
+Or abbreviated: `cmd> funnel 'c:/Program Files/funnel/examples/data/MyDataVariable1.in' 'c:/Program Files/funnel/examples/data/MyDataVariable2.in' -r` 
