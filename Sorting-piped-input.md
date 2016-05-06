@@ -8,7 +8,7 @@ It doesn't get any simpler than this.  The standard input is read and sorted on 
 
 ##### Try it out
 
-`cmd> funnel <"c:/Program Files/funnel/examples/data/MyDataVariable.in"
+`cmd> funnel <'c:/Program Files/funnel/examples/data/MyDataVariable.in'
 
 ##### Alternatives
 
