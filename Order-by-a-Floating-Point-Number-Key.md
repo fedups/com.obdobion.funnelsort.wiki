@@ -18,7 +18,7 @@ The [[orderBy]] parameter does not specify the field type (float), that is done 
 
 Using abbreviations and defaults.
 
-`cmd> funnel 'c:/Program Files/funnel/examples/data/MyDataVariable.in' --col(-n populationPercent float -o 10 -l 5) --ord(populationPercent)`
+`cmd> funnel 'c:/Program Files/funnel/examples/data/MyDataVariable.in' --col(-n populationPercent float -o 14 -l 5) --ord(populationPercent)`
 
 Using a predefined, reusable, column definition for this file.
 
