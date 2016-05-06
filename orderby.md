@@ -18,3 +18,14 @@ Parameters
             Upper vs lower case matters.
             Possible choices are: **ASC DESC AASC ADESC**.
             If unspecified, the default will be ASC.
+
+##### Comments
+
+See the [[columnsIn]] parameter since it is a prerequisite to using this orderBy parameter.
+
+
+
+##### Examples
+
+[[Order One Key Ascending]]
+[[Order Multiple Keys]]
