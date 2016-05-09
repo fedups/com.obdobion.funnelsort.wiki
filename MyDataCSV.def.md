@@ -1,0 +1,9 @@
+    --columnsIn
+    	(-n FIPS -f 1 int)
+    	(-n postalCode -f 2 string)
+    	(-n stateName -f 3 string)
+    	(-n povertyAll -f 4 int)
+    	(-n povertyAllPercent -f 5 float)
+    	(-n medianHouseholdIncome -f 6 int)
+    
+    --csv(EXCEL -h)
