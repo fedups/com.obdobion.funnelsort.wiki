@@ -9,7 +9,7 @@
 
 This will display only 2 records on the console since there are only 2 different severities in the file (INFO and FATAL).  The first INFO and the FIRST FATAL will be kept after the sort.
 
-It is important to remember that duplicate detection is based on the [[orderBy]].  I record is only a duplicate if its keys are exactly the same, and the [[orderBy]] specifies the keys.
+It is important to remember that duplicate detection is based on the [[orderBy]].  A record is only a duplicate if its keys are exactly the same, and the [[orderBy]] specifies the keys.
 
 ##### Try it out
 
