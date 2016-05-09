@@ -6,6 +6,10 @@ The examples are kept as simple as possible to showcase a specific feature only.
 
 _The documentation for each command also links to a subset of these same examples._
 
+[[Copy a file without changing order]]
+
+[[Copy in Reverse Order]]
+
 [[Creating a new file]]
 
 [[Order by a Descending Date Key]]
