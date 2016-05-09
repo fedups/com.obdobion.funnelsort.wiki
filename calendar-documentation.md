@@ -1,7 +1,4 @@
-    This class parses phrases that will be used to compute a date. That date will be returned as a Calendar. 
-    
     The first token can be a special date function that is relative to the current date. 
-    
     
     Today or Now 
     specific date in a format that is supported by the Date argument. 
