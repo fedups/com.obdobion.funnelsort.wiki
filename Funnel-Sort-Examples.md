@@ -52,4 +52,8 @@ _The documentation for each command also links to a subset of these same example
 
 [[Sorting piped-input]]
 
+[[Stop reading input at a record number]]
+
+[[Stop reading input at a timestamp]]
+
 [[Wildcards in the input file specification]]
