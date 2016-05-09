@@ -14,3 +14,5 @@ If you specify ByKey then the file will be sorted on the entire contents of each
 [[Copy a file without changing order]]
 
 [[Copy in Reverse Order]]
+
+[[Collate multiple files]]
