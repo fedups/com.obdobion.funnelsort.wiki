@@ -11,6 +11,15 @@ The input files to these examples is a small set of reused files.  They can be f
 5. [[MyDataFixed.in]]
 6. [[MyLog.in]]
 
+There is also a set of files that define these input files (*.def).  They can be found in the installation directory folder of examples.  These definition files are used in examples with the @ indicator.  @filename lets you put commonly used commands in a file and reference them in future sorts.
+
+1. [[MyDataVariable.def]]
+2. [[MyDataCSV.def]]
+3. [[MyDataFixed.def]]
+4. [[MyLog.def]]
+
+Notice that although there are 3 variable data files (MyDataVariable*) there is only one definition.  That is because the format of the all of the variable files are the same and a single definition file serves all 3.
+
 ##### Sorted list of all the examples
 
 _The documentation for each command also links to a subset of these same examples._
