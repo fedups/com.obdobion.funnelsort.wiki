@@ -14,3 +14,7 @@ Double quote the parameter (string) so that the DOS command line processor prope
 `<DoubleQuote><SingleQuote>YourEquationHere<SingleQuote><DoubleQuote>`
 
 As in: `--stopWhen "'recordnumber > 100'"`
+
+Also, if a quoted literal is needed in the equation then escape the single quotes.  
+
+As in: `--stopWhen "'rtrim(stateName) = \'Illinois\''"`
