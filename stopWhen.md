@@ -7,7 +7,7 @@ The sort will stop reading input when this equation returns TRUE.  See
         least 1.
 
 
-#### TIP
+##### TIP
 
 Double quote the parameter (string) so that the DOS command line processor properly handles the embedded control characters.
 
@@ -18,3 +18,9 @@ As in: `--stopWhen "'recordnumber > 100'"`
 Also, if a quoted literal is needed in the equation then escape the single quotes.  
 
 As in: `--stopWhen "'rtrim(stateName) = \'Illinois\''"`
+
+##### Examples
+
+[[Stop reading input at a record number]]
+
+[[Stop reading input at a timestamp]]
