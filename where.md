@@ -12,3 +12,7 @@ Double quote the parameter (string) so that the DOS command line processor prope
 `<DoubleQuote><SingleQuote>YourEquationHere<SingleQuote><DoubleQuote>`
 
 As in: `--where "'medianHouseholdIncome >= 30000 && medianHouseholdIncome < 40000'"`
+
+Also, if a quoted literal is needed in the equation then escape the single quotes.  
+
+As in: `--where "'rtrim(stateName) = \'Illinois\''"`
