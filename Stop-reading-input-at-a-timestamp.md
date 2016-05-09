@@ -6,7 +6,7 @@
 
 ##### Comments
 
-The date functions are very flexible and the documentation can be found at [[calander documentation]].
+The date functions are very flexible and the documentation can be found at [[calendar documentation]].
 
 This example will use the log time stamp (logTime) from the record and compare it to the end of the provided day.  It will stop reading the input on the first record for the 7th of May in 2016.
 
