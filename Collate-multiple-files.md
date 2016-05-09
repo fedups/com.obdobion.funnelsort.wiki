@@ -1,6 +1,8 @@
 ##### Command
 
-    'c:/Program Files/funnel/examples/data/MyDataVariable.in' 'c:/Program Files/funnel/examples/data/MyDataVariable.in' --copy Original
+    'c:/Program Files/funnel/examples/data/MyDataVariable.in' 
+    'c:/Program Files/funnel/examples/data/MyDataVariable.in' 
+       --copy Original
 
 ##### Comments
 
