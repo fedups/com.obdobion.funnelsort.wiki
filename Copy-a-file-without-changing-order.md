@@ -14,4 +14,4 @@ This will display this file on the console completely unchanged.
 
 Using abbreviations and defaults.
 
-    'cmd> funnel 'c:/Program Files/funnel/examples/data/MyDataVariable.in' -c o`
+    cmd> funnel 'c:/Program Files/funnel/examples/data/MyDataVariable.in' -c o
