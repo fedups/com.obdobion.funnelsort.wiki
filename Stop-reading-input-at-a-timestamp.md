@@ -6,7 +6,7 @@
 
 ##### Comments
 
-
+The date functions are very flexible and the documentation can be found at [[calander documentation]].
 
 ##### Try it out
 
