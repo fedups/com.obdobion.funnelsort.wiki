@@ -24,6 +24,8 @@ _The documentation for each command also links to a subset of these same example
 
 [[Order One Key Ascending]]
 
+[[Sort a file keeping the first duplicate]]
+
 [[Sorting a file to standard out (console)]]
 
 [[Sorting multiple files in a single run]]
