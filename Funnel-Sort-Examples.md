@@ -2,6 +2,15 @@ All examples are also provided as files in the installation directory under the 
 
 The examples are kept as simple as possible to showcase a specific feature only.  It will most likely be the case that you would more than one example to piece together a sort that you are in need of.
 
+The input files to these examples is a small set of reused files.  They can be found in the installation directory folder of examples/data.
+
+1. [[MyDataVariable.in]]
+2. [[MyDataVariable1.in]]
+3. [[MyDataVariable2.in]]
+4. [[MyDataCSV.in]]
+5. [[MyDataFixed.in]]
+6. [[MyLog.in]]
+
 ##### Sorted list of all the examples
 
 _The documentation for each command also links to a subset of these same examples._
