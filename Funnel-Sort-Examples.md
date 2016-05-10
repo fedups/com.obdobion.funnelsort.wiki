@@ -42,6 +42,8 @@ _The documentation for each command also links to a subset of these same example
 
 [[Order One Key Ascending]]
 
+[[Select rows where condition is true]]
+
 [[Sort a file keeping the first duplicate]]
 
 [[Sorting a file to standard out (console)]]
