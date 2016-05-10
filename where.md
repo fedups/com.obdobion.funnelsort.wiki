@@ -16,3 +16,7 @@ As in: `--where "'medianHouseholdIncome >= 30000 && medianHouseholdIncome < 4000
 Also, if a quoted literal is needed in the equation then escape the single quotes.  
 
 As in: `--where "'rtrim(stateName) = \'Illinois\''"`
+
+##### Examples
+
+[[Select rows where condition is true]]
