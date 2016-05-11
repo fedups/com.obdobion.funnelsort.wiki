@@ -12,15 +12,11 @@ Column references defining the output file layout.
 
 * `-e --equation <string>` _(optional)_
 
-Used instead of a column name, this will be evaluated with the
-                result written to the output.
+    Used instead of a column name, this will be evaluated with the result written to the output.
     
 * `-d --format <string>` _(optional)_
 
-The format for converting the contents of the data to be written.
-                Use Java Formatter rules for making the format.  The format must
-                match the type of the data.
-                Upper vs lower case matters.
+    The format for converting the contents of the data to be written. Use Java Formatter rules for making the format.  The format must match the type of the data.  Upper vs lower case matters.
 
 * `-l --length <integer>` _(optional)_
 
