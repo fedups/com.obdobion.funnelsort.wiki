@@ -24,8 +24,6 @@ This is an organized list of all of the features.  A quick and easy reminder of 
 
 [[formatOut]]
 
-[[variableoutput]]
-
 [[eolOut]]
 
 ##### File Definition Parameters
@@ -36,7 +34,11 @@ This is an organized list of all of the features.  A quick and easy reminder of 
 
 [[eol]]
 
-[[fixed]]
+[[variableoutput]]
+
+[[fixedIn]]
+
+[[fixedOut]]
 
 ##### Processing Control Parameters
 
