@@ -48,3 +48,5 @@ Column references defining the output file layout.
 [[Format with Filler]]
 
 [[Format with a formatted number]]
+
+[[Format a date/time]]
