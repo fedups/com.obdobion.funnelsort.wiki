@@ -26,6 +26,8 @@ _The documentation for each command also links to a subset of these same example
 
 [[Change the end of record delimiter to a word]]
 
+[[Convert file to upper case]]
+
 [[Copy a file without changing order]]
 
 [[Copy in Reverse Order]]
@@ -43,8 +45,6 @@ _The documentation for each command also links to a subset of these same example
 [[Format with filler]]
 
 [[Format with a formatted number]]
-
-[[One Column for Entire Row Contents]]
 
 [[Order by a Descending Date Key]]
 
