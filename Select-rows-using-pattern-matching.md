@@ -8,7 +8,7 @@
 
 The purpose of this example is to show the richness of the string comparison in the --[[where]] clause.  There are 3 functions in the equation; match, empty, and not.  
 
-The `match` function accepts 2 parameters, the data (`contents` in this example) and the pattern.  `match` returns the part of the string that was matched.  In this case we looking for any pair of digits that have a space on either side.  Use [[Java Pattern Matching]] documentation for options in constructing a pattern.
+The `match` function accepts 2 parameters, the data (`contents` in this example) and the pattern.  `match` returns the part of the string that was matched.  In this case we looking for any pair of digits that have a space on either side.  Use [Java Pattern Matching](https://docs.oracle.com/javase/8/docs/api/java/util/regex/Pattern.html) documentation for options in constructing a pattern.
 
 The `empty` funtion accepts a single parameter of type `string`.  In this case it is the result of the `match` function.  If the `match` function does not find a match then it returns an empty string ("").  `empty` returns a boolean `true` if the string is empty.
 
