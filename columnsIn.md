@@ -47,4 +47,5 @@ The value must be from 1 to 255 inclusive
 
 ##### Examples
 
-[[One Column for Entire Row Contents]]
+[[Convert file to upper case]]
+
