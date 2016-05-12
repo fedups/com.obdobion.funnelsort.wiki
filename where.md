@@ -20,3 +20,5 @@ As in: `--where "'rtrim(stateName) = \'Illinois\''"`
 ##### Examples
 
 [[Select rows where condition is true]]
+
+[[Select rows using pattern matching]]
