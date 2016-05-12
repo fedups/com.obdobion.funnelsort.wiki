@@ -16,7 +16,7 @@ Column references defining the output file layout.
     
 * `-d --format <string>` _(optional)_
 
-    The format for converting the contents of the data to be written. Use Java Formatter rules for making the format.  The format must match the type of the data.  Upper vs lower case matters.
+    The format for converting the contents of the data to be written. Use [Java Formatter rules](https://docs.oracle.com/javase/8/docs/api/java/util/Formatter.html) for making the format.  The format must match the type of the data. 
 
 * `-l --length <integer>` _(optional)_
 
@@ -46,3 +46,5 @@ Column references defining the output file layout.
 [[Format with computed column]]
 
 [[Format with Filler]]
+
+[[Format with a formatted number]]
