@@ -25,7 +25,7 @@ The third use of filler is to create a **** field in the output.  The `size` par
 
 ##### Try it out
 
-`cmd> funnel @formatComputeColumn.fun`
+`cmd> funnel @formatFiller.fun`
 
 ##### Alternatives
 
