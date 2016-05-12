@@ -44,6 +44,8 @@ _The documentation for each command also links to a subset of these same example
 
 [[Select rows where condition is true]]
 
+[[Select rows using pattern matching]]
+
 [[Sort a file keeping the first duplicate]]
 
 [[Sorting a file to standard out (console)]]
