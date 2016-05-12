@@ -30,6 +30,10 @@ _The documentation for each command also links to a subset of these same example
 
 [[Creating a new file]]
 
+[[Format with 2 columns]]
+
+[[Format with computed column]]
+
 [[Order by a Descending Date Key]]
 
 [[Order by a Floating Point Number Key]]
