@@ -5,3 +5,9 @@ The byte(s) that end each line in a variable length record file.  This
         the --[[eol]] value will be used.
         Although no value is required, if you specify one you must specify at
         least 1.
+
+##### Examples
+
+[[DOS to UNIX conversion]]
+
+[[Change the end of record delimiter to a word]]
