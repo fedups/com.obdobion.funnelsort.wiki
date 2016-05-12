@@ -15,7 +15,7 @@ The medianHouseholdIncome is a little odd in the file, about half of the values 
 
 Only computed output can be formatted.  So rather than just using the column name (like stateName is) we use the `--equation` parameter.  Using an equation requires a `length` to be specified, so that is there too.
 
-`--format` use the [Java Formatter rules](https://docs.oracle.com/javase/8/docs/api/java/util/Formatter.html).  In this case the number will be right justified (default), negatives will be parenthesized, and commas will be inserted where appropriate.
+`--format` uses the [Java Formatter rules](https://docs.oracle.com/javase/8/docs/api/java/util/Formatter.html).  In this case the number will be right justified (default), negatives will be parenthesized, and commas will be inserted where appropriate.
 
 ##### Try it out
 
