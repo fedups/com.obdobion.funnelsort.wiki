@@ -24,11 +24,15 @@ Notice that although there are 3 variable data files (MyDataVariable*) there is 
 
 _The documentation for each command also links to a subset of these same examples._
 
+[[Change the end of record delimiter to a word]]
+
 [[Copy a file without changing order]]
 
 [[Copy in Reverse Order]]
 
 [[Creating a new file]]
+
+[[DOS to UNIX conversion]]
 
 [[Format with 2 columns]]
 
