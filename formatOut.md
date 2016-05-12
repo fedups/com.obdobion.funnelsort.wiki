@@ -38,3 +38,7 @@ Column references defining the output file layout.
 * `-f --filler <byte>` _(optional)_
 
     The trailing filler character to use for a short field.  The default is a space.
+
+##### Examples
+
+[[Format with 2 columns]]
