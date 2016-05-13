@@ -1,8 +1,4 @@
-`--help` _(optional)_
-
-    Funnel is a sort / copy / merge utility.
-    
-    Version 1.5.11.  The log4j configuration file is C:\Program Files\funnel\log4j.xml.
+    Version 1.5.13.  The log4j configuration file is C:\Program Files\funnel\log4j.xml.
     
     Import path = C:\Program Files\funnel\scripts; C:\Program Files\funnel\examples;
     
@@ -127,16 +123,16 @@
             Although no value is required, if you specify one you must specify at
             least 1.
     
-        [--eol <byte>]
+        [--variableInput <byte>]
             The byte(s) that end each line in a variable length record file.
             Although no value is required, if you specify one you must specify at
             least 1.
             If unspecified, the default will be cr(13) lf(10).
     
-        [--eolOut <byte>]
+        [--variableOutput <byte>]
             The byte(s) that end each line in a variable length record file.  This
-            will be used to write the output file.  If this is not specified then
-            the --eol value will be used.
+            will be used to write the output file as a variable length file.  If
+            this is not specified then the --variableInput value will be used.
             Although no value is required, if you specify one you must specify at
             least 1.
     
@@ -213,9 +209,6 @@
     
             [-q --quote <byte>]
                 Sets the quoteChar of the format to the specified character.
-    
-        [--variableoutput]
-            Use this to cause a fixed input to be written as variable.
     
         [--workDirectory <file>]
             The directory where temp files will be handled.
