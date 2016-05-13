@@ -12,4 +12,4 @@ _Row_ and _Record_, when used in this manual mean exactly the same thing and are
 
 [[Funnel Sort Log File]].  Funnel sort writes a log for everything it does.  There is a wealth of information that can be found there.
 
-[[Funnel Sort Command Documentation]].  This section is a detailed command by command description of what you can do with funnel sort.
+[[Funnel Sort Command Documentation]].  This section is a detailed command by command description of what you can do with funnel sort.  You may want to quickly browse the [[help]] page.  It is a capture of the `funnel --help` command.
