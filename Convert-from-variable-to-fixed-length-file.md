@@ -18,7 +18,3 @@ The input data is in variable length format, end-of-line delimiters are the defa
 Using abbreviations and defaults.
 
 `cmd> funnel 'c:/Program Files/funnel/examples/data/MyDataVariable.in' --fixedOut 46 -c O`
-
-Using a predefined definition of the file.
-
-`cmd> funnel 'c:/Program Files/funnel/examples/data/MyDataFixed.in' --fixedIn 46 --variableOut CR LF -c O`
