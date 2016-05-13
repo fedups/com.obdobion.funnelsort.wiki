@@ -28,6 +28,10 @@ _The documentation for each command also links to a subset of these same example
 
 [[Convert file to upper case]]
 
+[[Convert from fixed to variable length file]]
+
+[[Convert from variable to fixed length file]]
+
 [[Copy a file without changing order]]
 
 [[Copy in Reverse Order]]
