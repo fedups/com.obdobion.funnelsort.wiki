@@ -8,7 +8,7 @@ _Row_ and _Record_, when used in this manual mean exactly the same thing and are
 
 _Funnel Sort For Windows Installation Instructions_.  Funnel sort is written in Java and a such is portable.  There is currently an installation program for Windows.  Funnel sort can also be run on Linux but for the time being an installation file for Linux is not provided.
 
-_Funnel Sort Execution Details_.  Funnel sort is run from the command line by specifying command line options when starting the program.  ALl of the examples show how funnel is run from the command line.
+_Funnel Sort Execution Details_.  Funnel sort is run from the command line by specifying command line options when starting the program.  The examples show how funnel is run from the command line.
 
 [[Funnel Sort Log File]].  Funnel sort writes a log for everything it does.  There is a wealth of information that can be found there.
 
