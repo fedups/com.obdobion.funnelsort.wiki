@@ -34,6 +34,8 @@ _The documentation for each command also links to a subset of these same example
 
 [[Creating a new file]]
 
+[[CSV sorted on columns]]
+
 [[DOS to UNIX conversion]]
 
 [[Format with 2 columns]]
