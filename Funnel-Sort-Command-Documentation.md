@@ -24,8 +24,6 @@ This is an organized list of all of the features.  A quick and easy reminder of 
 
 [[formatOut]]
 
-[[variableOutput]]
-
 ##### File Definition Parameters
 
 [[columnsIn]]
@@ -34,7 +32,7 @@ This is an organized list of all of the features.  A quick and easy reminder of 
 
 [[variableInput]]
 
-[[variableoutput]]
+[[variableOutput]]
 
 [[fixedIn]]
 
