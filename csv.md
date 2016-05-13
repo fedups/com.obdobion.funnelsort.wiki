@@ -49,3 +49,7 @@ The definition of the CSV file being read as input.  Using this
 * `-q --quote <byte>` _(optional)_
 
     Sets the quoteChar of the format to the specified character.
+
+##### Examples
+
+[[CSV sorted on columns]]
