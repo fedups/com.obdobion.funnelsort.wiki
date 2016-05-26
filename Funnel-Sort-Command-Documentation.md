@@ -40,7 +40,7 @@ This is an organized list of all of the features.  A quick and easy reminder of 
 
 ##### Processing Control Parameters
 
-[[maxrows]]
+[[rowmax]]
 
 [[diskWork]]
 
