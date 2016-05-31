@@ -1,6 +1,6 @@
 `--avg ()` _(optional)_
 
-A list of columns that will be analyzed for their respective maximum values per unique sort key.
+A list of columns that will be analyzed for their respective average values per unique sort key.
 Although no value is required, if you specify one you must specify at    least 1.
     
         [positional <string>]
