@@ -20,6 +20,18 @@ This is an organized list of all of the features.  A quick and easy reminder of 
 
 [[where]]
 
+##### Aggregate Function Parameters
+
+[[avg]]
+
+[[count]]
+
+[[max]]
+
+[[min]]
+
+[[sum]]
+
 ##### Record Modification Parameters
 
 [[formatOut]]
