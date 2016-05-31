@@ -17,7 +17,7 @@ The output of this command will insert _new_ data into each row after the stateN
 
 ##### Try it out
 
-`cmd> funnel @formatComputeColumn.fun`
+`cmd> funnel @formatComputedColumn.fun`
 
 ##### Alternatives
 
