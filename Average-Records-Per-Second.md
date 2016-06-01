@@ -8,7 +8,7 @@
 
 ##### Comments
 
-This example selects lines from the log file that contain the phrase `rowsPerSecond`.  It then searches that line for the number associated with that phrase and converts it to an integer so that the acerage can be taken.  The average is for all lines selected from the file.  Only one line is written to the output and is formatted by the `--format` parameter.
+This example selects lines from the log file that contain the phrase `rowsPerSecond`.  It then searches that line for the number associated with that phrase and converts it to an integer so that the average can be taken.  The average is for all lines selected from the file.  Only one line is written to the output and is formatted by the `--format` parameter.
 
 
 ##### Try it out
