@@ -24,6 +24,8 @@ Notice that although there are 3 variable data files (MyDataVariable*) there is 
 
 _The documentation for each command also links to a subset of these same examples._
 
+[[Average Records Per Second]]
+
 [[Change the end of record delimiter to a word]]
 
 [[Convert file to upper case]]
@@ -35,6 +37,8 @@ _The documentation for each command also links to a subset of these same example
 [[Copy a file without changing order]]
 
 [[Copy in Reverse Order]]
+
+[[Count the number of sort jobs in the log]]
 
 [[Creating a new file]]
 
