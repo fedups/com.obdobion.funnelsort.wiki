@@ -24,6 +24,8 @@ Notice that although there are 3 variable data files (MyDataVariable*) there is 
 
 _The documentation for each command also links to a subset of these same examples._
 
+[[Aggregates]]
+
 [[Average Records Per Second]]
 
 [[Change the end of record delimiter to a word]]
