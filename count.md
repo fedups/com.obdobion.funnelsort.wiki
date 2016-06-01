@@ -8,4 +8,6 @@ Count the number of records per unique sort key.    Although no value is require
 
 ##### Examples
 
+[[Aggregates]]
+
 [[Count the number of sort jobs in the log]]
