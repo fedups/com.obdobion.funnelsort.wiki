@@ -40,7 +40,7 @@
         positional <enum>
             The data type of the key in the file.
             Upper vs lower case matters.
-            Possible choices are: String Integer Float BInteger BFloat Date 
+            Possible choices are: String Integer Float BInteger BFloat Date Byte 
 
         [-f --field <integer>]
             If this is a CSV file then use this instead of offset and length.
