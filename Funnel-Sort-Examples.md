@@ -58,6 +58,10 @@ _The documentation for each command also links to a subset of these same example
 
 [[Format with a formatted number]]
 
+[[Hex dump entire row]]
+
+[[Hex dump specific columns]]
+
 [[Order by a Descending Date Key]]
 
 [[Order by a Floating Point Number Key]]
