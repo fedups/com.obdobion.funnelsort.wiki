@@ -36,6 +36,8 @@ This is an organized list of all of the features.  A quick and easy reminder of 
 
 [[formatOut]]
 
+[[hexDump]]
+
 ##### File Definition Parameters
 
 [[columnsIn]]
