@@ -1,4 +1,4 @@
-    Version 1.5.18.  The log4j configuration file is C:\Program Files\funnel\log4j.xml.
+    Version 1.5.21.  The log4j configuration file is C:\Program Files\funnel\log4j.xml.
 
     Import path = C:\Program Files\funnel\scripts; C:\Program Files\funnel\examples;
 
