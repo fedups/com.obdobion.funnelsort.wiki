@@ -170,6 +170,14 @@
             Possible choices are: ASC DESC AASC ADESC 
             If unspecified, the default will be ASC.
 
+    [--hexDump ()]
+        Columns that will be shown in hex format.
+
+        Although no value is required, if you specify one you must specify at
+        least 1.
+        [positional <string>]
+            A previously defined column name.
+
     [--count ()]
         Count the number of records per unique sort key
 
