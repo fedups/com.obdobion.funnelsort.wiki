@@ -13,3 +13,5 @@ _Funnel Sort Execution Details_.  Funnel sort is run from the command line by sp
 [[Funnel Sort Log File]].  Funnel sort writes a log for everything it does.  There is a wealth of information that can be found there.
 
 [[Funnel Sort Command Documentation]].  This section is a detailed command by command description of what you can do with funnel sort.  You may want to quickly browse the [[help]] page.  It is a capture of the `funnel --help` command.
+
+[[System Variables]] can be used in equations where ever equations are supported; like `--where`, `--stopWhen`, `--formatOut`...
