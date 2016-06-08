@@ -3,3 +3,7 @@ System variables are provided as variables in equations.  They allow for stateme
 `recordnumber`
 
 `recordsize`
+
+##### Examples
+
+[[Hex Dump Row]]
