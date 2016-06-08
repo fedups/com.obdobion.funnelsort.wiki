@@ -6,4 +6,4 @@ System variables are provided as variables in equations.  They allow for stateme
 
 ##### Examples
 
-[[Hex Dump Row]]
+[[Hex dump entire row]]
