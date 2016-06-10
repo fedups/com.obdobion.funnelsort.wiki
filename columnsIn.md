@@ -16,7 +16,7 @@ It is likely that for common files you will define the columns in a separate fil
 
     The data type of the key in the file.
             Upper vs lower case matters.
-            Possible choices are: String Integer Float BInteger BFloat Date
+            Possible choices are: String Integer Float BInteger BFloat Date Byte Filler
 
 * `-f --field <integer>`  _(optional)_
 
