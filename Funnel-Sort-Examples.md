@@ -26,6 +26,8 @@ Notice that although there are 3 variable data files (MyDataVariable*) there is 
 
 _The documentation for each command also links to a subset of these same examples._
 
+[[Add a header to a file]]
+
 [[Aggregates]]
 
 [[Average Records Per Second]]
