@@ -1,6 +1,6 @@
 ##### Command
 
-   'c:/Program Files/funnel/examples/data/MyDataVariable.in' 
+    'c:/Program Files/funnel/examples/data/MyDataVariable.in' 
       --headerOut
        (--equation 'date("today")' --format '%tc' --length 10)
        (--length 10 --filler '*')
