@@ -78,6 +78,8 @@ _The documentation for each command also links to a subset of these same example
 
 [[Order One Key Ascending]]
 
+[[Remove header from file]]
+
 [[Select rows where condition is true]]
 
 [[Select rows using pattern matching]]
