@@ -55,5 +55,6 @@ Column references defining the output file header layout.  Although no value is 
 
 ##### Examples
 
+[[Remove header from file]]
 
 
