@@ -60,6 +60,8 @@ _The documentation for each command also links to a subset of these same example
 
 [[Format with a formatted number]]
 
+[[Header gets copied to output]]
+
 [[Hex dump entire row]]
 
 [[Hex dump specific columns]]
