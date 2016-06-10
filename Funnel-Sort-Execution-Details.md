@@ -1,0 +1,3 @@
+The command format and processing is handled by the open source project [argument](http://github.com/fedup41/argument/wiki).  Look at that project when trying to write the commands for funnel.  Essentially, commands are started with a `--` and then a command.  There is usually a short hand alternative for each command and those start with `-` followed by a single character.  
+
+Whenever an equation is used the format and processing of it is handled by the open source project  [algebrain](http://github.com/fedup41/algebrain/wiki).  Usually, variables in an equation can be any data or header columns that you have defined.  Some additional variables are [[System Variables]].  `--equation 'recordNumber > 100'` is an example of using a system variable in an equation.
