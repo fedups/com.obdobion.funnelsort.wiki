@@ -57,4 +57,6 @@ Column references defining the output file header layout.  Although no value is 
 
 [[Remove header from file]]
 
+[[Add a header to a file]]
+
 
