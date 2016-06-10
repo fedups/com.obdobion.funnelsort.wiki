@@ -40,5 +40,6 @@ Column definitions defining the file header layout.  Although no value is requir
 
 ##### Examples
 
+[[Header gets copied to output]]
 
 
