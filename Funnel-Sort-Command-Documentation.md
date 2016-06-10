@@ -36,6 +36,8 @@ This is an organized list of all of the features.  A quick and easy reminder of 
 
 [[formatOut]]
 
+[[headerOut]]
+
 [[hexDump]]
 
 ##### File Definition Parameters
@@ -43,6 +45,8 @@ This is an organized list of all of the features.  A quick and easy reminder of 
 [[columnsIn]]
 
 [[csv]]
+
+[[headerIn]]
 
 [[variableInput]]
 
